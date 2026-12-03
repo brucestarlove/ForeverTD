@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Roadhold</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header id="top">
+        <div class="brand">
+          <p class="eyebrow">Graybox tower defense</p>
+          <h1>Roadhold</h1>
+        </div>
+        <div id="hud" hidden>
+          <p id="gold"></p>
+          <p id="lives"></p>
+          <p id="wave"></p>
+          <button type="button" id="wave-btn" data-act="wave">Start wave</button>
+          <button type="button" data-act="speed">1×</button>
+          <button type="button" id="auto-btn" data-act="auto">Auto off</button>
+          <button type="button" id="pause-btn" data-act="pause">Pause</button>
+          <button type="button" data-act="menu">Menu</button>
+        </div>
+      </header>
+      <div id="layout">
+        <div id="view">
+          <div id="stage" hidden>
+            <div id="floaters"></div>
+            <div id="veil" hidden></div>
+          </div>
+          <div id="pages"></div>
+        </div>
+        <aside id="side" hidden></aside>
+      </div>
+      <p id="boot-status" hidden>loading</p>
+      <p id="toast" hidden></p>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

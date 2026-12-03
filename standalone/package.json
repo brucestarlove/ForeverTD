@@ -1,0 +1,23 @@
+{
+  "name": "roadhold",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Standalone tower defense ported from the ForeverTD rules. Graybox theme, Three.js presentation.",
+  "scripts": {
+    "extract": "node scripts/extract-mechanics.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types src/sim/selftest.ts"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "fengari": "0.1.4",
+    "typescript": "5.9.3",
+    "vite": "7.2.7"
+  }
+}
